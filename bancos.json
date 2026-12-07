@@ -1,0 +1,2600 @@
+[
+  {
+    "id": "holded-es",
+    "nombre": "Holded",
+    "pais": "ES",
+    "tipo": "neobanco",
+    "prefijos": [],
+    "marca": "holded",
+    "web": "holded.com",
+    "logo": "logos/holded.svg"
+  },
+  {
+    "id": "n26-es",
+    "nombre": "N26",
+    "pais": "ES",
+    "tipo": "neobanco",
+    "prefijos": [
+      "1563"
+    ],
+    "marca": "n26",
+    "web": "n26.com",
+    "logo": "logos/n26.svg"
+  },
+  {
+    "id": "abanca-es",
+    "nombre": "Abanca",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "2080"
+    ],
+    "marca": "abanca",
+    "web": "abanca.com",
+    "logo": "logos/abanca.svg"
+  },
+  {
+    "id": "activobank-es",
+    "nombre": "ActivoBank",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0230"
+    ],
+    "marca": "activobank",
+    "web": "activobank.com",
+    "logo": "logos/activobank.svg"
+  },
+  {
+    "id": "american-express-es",
+    "nombre": "American Express",
+    "pais": "ES",
+    "tipo": "tarjeta",
+    "prefijos": [],
+    "marca": "american-express",
+    "web": "americanexpress.com",
+    "logo": "logos/american-express.svg"
+  },
+  {
+    "id": "andbank-es",
+    "nombre": "Andbank",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "1544"
+    ],
+    "marca": "andbank",
+    "web": "andbank.es",
+    "logo": "logos/andbank.jpg"
+  },
+  {
+    "id": "arquia-banca-es",
+    "nombre": "Arquia Banca",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3183"
+    ],
+    "marca": "arquia-banca",
+    "web": "arquia.com",
+    "logo": "logos/arquia-banca.svg"
+  },
+  {
+    "id": "eurocaja-rural-es",
+    "nombre": "Eurocaja Rural",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3081"
+    ],
+    "marca": "eurocaja-rural",
+    "web": "eurocajarural.es",
+    "logo": "logos/eurocaja-rural.svg"
+  },
+  {
+    "id": "banca-march-es",
+    "nombre": "Banca March",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0061"
+    ],
+    "marca": "banca-march",
+    "web": "bancamarch.es",
+    "logo": "logos/banca-march.svg"
+  },
+  {
+    "id": "banca-pueyo-es",
+    "nombre": "Banca Pueyo",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0078"
+    ],
+    "marca": "banca-pueyo",
+    "web": "bancapueyo.es",
+    "logo": "logos/banca-pueyo.png"
+  },
+  {
+    "id": "banco-caminos-es",
+    "nombre": "Banco Caminos",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0234"
+    ],
+    "marca": "banco-caminos",
+    "web": "bancocaminos.es",
+    "logo": "logos/banco-caminos.png"
+  },
+  {
+    "id": "bancofar-es",
+    "nombre": "Bancofar",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0125"
+    ],
+    "marca": "bancofar",
+    "web": "bancofar.es",
+    "logo": "logos/bancofar.png"
+  },
+  {
+    "id": "bankia-es",
+    "nombre": "Bankia",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "2038"
+    ],
+    "marca": "bankia",
+    "web": "bankia.es",
+    "logo": "logos/bankia.svg"
+  },
+  {
+    "id": "bankinter-es",
+    "nombre": "Bankinter",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0128"
+    ],
+    "marca": "bankinter",
+    "web": "bankinter.com",
+    "logo": "logos/bankinter.svg"
+  },
+  {
+    "id": "bankoa-es",
+    "nombre": "Bankoa",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0138"
+    ],
+    "marca": "bankoa",
+    "web": "bankoa.es",
+    "logo": "logos/bankoa.jpg"
+  },
+  {
+    "id": "bbva-es",
+    "nombre": "BBVA",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0182"
+    ],
+    "marca": "bbva",
+    "web": "bbva.es",
+    "logo": "logos/bbva.svg"
+  },
+  {
+    "id": "novo-banco-es",
+    "nombre": "Novo Banco",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0131"
+    ],
+    "marca": "novo-banco",
+    "web": "novobanco.es",
+    "logo": "logos/novo-banco.svg"
+  },
+  {
+    "id": "banco-finantia-sofinloc-es",
+    "nombre": "Banco Finantia Sofinloc",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0220"
+    ],
+    "marca": "banco-finantia-sofinloc",
+    "web": "finantia.es",
+    "logo": "logos/banco-finantia-sofinloc.svg"
+  },
+  {
+    "id": "blockchain-com-es",
+    "nombre": "Blockchain.com",
+    "pais": "ES",
+    "tipo": "cripto",
+    "prefijos": [],
+    "marca": "blockchain-com",
+    "web": "blockchain.com",
+    "logo": "logos/blockchain-com.svg"
+  },
+  {
+    "id": "caixabank-es",
+    "nombre": "CaixaBank",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "2100"
+    ],
+    "marca": "caixabank",
+    "web": "caixabank.es",
+    "logo": "logos/caixabank.svg"
+  },
+  {
+    "id": "caixabank-consumer-finance-es",
+    "nombre": "CaixaBank Consumer Finance",
+    "pais": "ES",
+    "tipo": "tarjeta",
+    "prefijos": [],
+    "marca": "caixabank",
+    "web": "caixabankpc.com",
+    "logo": "logos/caixabank.svg"
+  },
+  {
+    "id": "caixa-callosa-es",
+    "nombre": "Caixa Callosa",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3105"
+    ],
+    "marca": "caixa-callosa",
+    "web": "grupocooperativocajamar.es/caixacallosa",
+    "logo": "logos/caixa-callosa.svg"
+  },
+  {
+    "id": "banco-caixa-geral-es",
+    "nombre": "Banco Caixa Geral",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0130"
+    ],
+    "marca": "banco-caixa-geral",
+    "web": "bancocaixageral.es",
+    "logo": null
+  },
+  {
+    "id": "caixa-guissona-es",
+    "nombre": "Caixa Guissona",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3140"
+    ],
+    "marca": "caixa-guissona",
+    "web": "caixaguissona.com",
+    "logo": "logos/caixa-guissona.svg"
+  },
+  {
+    "id": "caixa-albalat-es",
+    "nombre": "Caixa Albalat",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3186"
+    ],
+    "marca": "caixa-albalat",
+    "web": "grupocooperativocajamar.es/caixalbalat",
+    "logo": "logos/caixa-albalat.png"
+  },
+  {
+    "id": "caixa-alqueries-es",
+    "nombre": "Caixa Alqueries",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3119"
+    ],
+    "marca": "caixa-alqueries",
+    "web": "grupocooperativocajamar.es/caixalqueries",
+    "logo": "logos/caixa-alqueries.svg"
+  },
+  {
+    "id": "caixaltea-es",
+    "nombre": "Caixaltea",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3045"
+    ],
+    "marca": "caixaltea",
+    "web": "caixaltea.es",
+    "logo": "logos/caixaltea.svg"
+  },
+  {
+    "id": "caixa-petrer-es",
+    "nombre": "Caixa Petrer",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3029"
+    ],
+    "marca": "caixa-petrer",
+    "web": "grupocooperativocajamar.es/caixapetrer",
+    "logo": "logos/caixa-petrer.svg"
+  },
+  {
+    "id": "caixa-alginet-es",
+    "nombre": "Caixa Alginet",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3179"
+    ],
+    "marca": "caixa-alginet",
+    "web": "grupocooperativocajamar.es/caixaruralalginet",
+    "logo": "logos/caixa-alginet.svg"
+  },
+  {
+    "id": "caixa-almenara-es",
+    "nombre": "Caixa Almenara",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3095"
+    ],
+    "marca": "caixa-almenara",
+    "web": "grupocooperativocajamar.es/caixaruralalmenara",
+    "logo": "logos/caixa-almenara.svg"
+  },
+  {
+    "id": "caixa-burriana-es",
+    "nombre": "Caixa Burriana",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3112"
+    ],
+    "marca": "caixa-burriana",
+    "web": "grupocooperativocajamar.es/caixaruralburriana",
+    "logo": "logos/caixa-burriana.svg"
+  },
+  {
+    "id": "caixa-xilxes-es",
+    "nombre": "Caixa Xilxes",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3157"
+    ],
+    "marca": "caixa-xilxes",
+    "web": "grupocooperativocajamar.es/caixaruraldexilxes",
+    "logo": "logos/caixa-xilxes.svg"
+  },
+  {
+    "id": "caixa-nules-es",
+    "nombre": "Caixa Nules",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3135"
+    ],
+    "marca": "caixa-nules",
+    "web": "grupocooperativocajamar.es/caixaruralnules",
+    "logo": "logos/caixa-nules.svg"
+  },
+  {
+    "id": "caixa-rural-vila-real-es",
+    "nombre": "Caixa Rural Vila-real",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3110"
+    ],
+    "marca": "caixa-rural-vila-real",
+    "web": "grupocooperativocajamar.es/caixaruralvila-real",
+    "logo": "logos/caixa-rural-vila-real.svg"
+  },
+  {
+    "id": "caixa-vilafames-es",
+    "nombre": "Caixa Vilafamés",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3165"
+    ],
+    "marca": "caixa-vilafames",
+    "web": "grupocooperativocajamar.es/caixaruralvilafames",
+    "logo": "logos/caixa-vilafames.svg"
+  },
+  {
+    "id": "caixa-vilavella-es",
+    "nombre": "Caixa Vilavella",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3160"
+    ],
+    "marca": "caixa-vilavella",
+    "web": "grupocooperativocajamar.es/caixaruralvilavella",
+    "logo": "logos/caixa-vilavella.svg"
+  },
+  {
+    "id": "caixa-sant-vicent-es",
+    "nombre": "Caixa Sant Vicent",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3102"
+    ],
+    "marca": "caixa-sant-vicent",
+    "web": "grupocooperativocajamar.es/caixasantvicent",
+    "logo": "logos/caixa-sant-vicent.svg"
+  },
+  {
+    "id": "caixa-turis-es",
+    "nombre": "Caixa Turís",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3123"
+    ],
+    "marca": "caixa-turis",
+    "web": "grupocooperativocajamar.es/caixaturis",
+    "logo": "logos/caixa-turis.svg"
+  },
+  {
+    "id": "caja-de-ingenieros-es",
+    "nombre": "Caja de Ingenieros",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3025"
+    ],
+    "marca": "caja-de-ingenieros",
+    "web": "caixaenginyers.com",
+    "logo": "logos/caja-de-ingenieros.png"
+  },
+  {
+    "id": "laboral-kutxa-es",
+    "nombre": "Laboral Kutxa",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3035"
+    ],
+    "marca": "laboral-kutxa",
+    "web": "laboralkutxa.com",
+    "logo": "logos/laboral-kutxa.jpg"
+  },
+  {
+    "id": "cajamar-es",
+    "nombre": "Cajamar",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3058"
+    ],
+    "marca": "cajamar",
+    "web": "cajamar.es",
+    "logo": "logos/cajamar.svg"
+  },
+  {
+    "id": "cajasur-es",
+    "nombre": "CajaSur",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0237"
+    ],
+    "marca": "cajasur",
+    "web": "cajasur.es",
+    "logo": "logos/cajasur.svg"
+  },
+  {
+    "id": "carrefour-pass-visa-es",
+    "nombre": "Carrefour Pass (Visa)",
+    "pais": "ES",
+    "tipo": "tarjeta",
+    "prefijos": [],
+    "marca": "carrefour-pass-visa",
+    "web": "pass.carrefour.es",
+    "logo": "logos/carrefour-pass-visa.svg"
+  },
+  {
+    "id": "ccm-banco-de-castilla-la-mancha-es",
+    "nombre": "CCM (Banco de Castilla-La Mancha)",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "2105"
+    ],
+    "marca": "ccm-banco-de-castilla-la-mancha",
+    "web": "ccm.es",
+    "logo": "logos/ccm-banco-de-castilla-la-mancha.svg"
+  },
+  {
+    "id": "visa-cepsa-es",
+    "nombre": "Visa Cepsa",
+    "pais": "ES",
+    "tipo": "tarjeta",
+    "prefijos": [],
+    "marca": "visa-cepsa",
+    "web": "cepsa.es",
+    "logo": "logos/visa-cepsa.svg"
+  },
+  {
+    "id": "coinc-es",
+    "nombre": "Coinc",
+    "pais": "ES",
+    "tipo": "neobanco",
+    "prefijos": [
+      "0128"
+    ],
+    "marca": "coinc",
+    "web": "coinc.es",
+    "logo": "logos/coinc.png"
+  },
+  {
+    "id": "colonya-caixa-pollenca-es",
+    "nombre": "Colonya Caixa Pollença",
+    "pais": "ES",
+    "tipo": "caja_ahorros",
+    "prefijos": [
+      "2056"
+    ],
+    "marca": "colonya-caixa-pollenca",
+    "web": "colonya.com",
+    "logo": "logos/colonya-caixa-pollenca.png"
+  },
+  {
+    "id": "caja-rural-de-cheste-es",
+    "nombre": "Caja Rural de Cheste",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3121"
+    ],
+    "marca": "caja-rural-de-cheste",
+    "web": "grupocooperativocajamar.es/crcheste",
+    "logo": "logos/caja-rural-de-cheste.svg"
+  },
+  {
+    "id": "caixa-rural-de-villar-es",
+    "nombre": "Caixa Rural de Villar",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3152"
+    ],
+    "marca": "caixa-rural-de-villar",
+    "web": "grupocooperativocajamar.es/crvillar",
+    "logo": "logos/caixa-rural-de-villar.svg"
+  },
+  {
+    "id": "cuenta-facto-banca-farmafactoring-es",
+    "nombre": "Cuenta Facto (Banca Farmafactoring)",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "1554"
+    ],
+    "marca": "cuenta-facto-banca-farmafactoring",
+    "web": "cuentafacto.bff.com",
+    "logo": "logos/cuenta-facto-banca-farmafactoring.svg"
+  },
+  {
+    "id": "deutsche-bank-es",
+    "nombre": "Deutsche Bank",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0019"
+    ],
+    "marca": "deutsche-bank",
+    "web": "deutsche-bank.es",
+    "logo": "logos/deutsche-bank.svg"
+  },
+  {
+    "id": "edenred-es",
+    "nombre": "Edenred",
+    "pais": "ES",
+    "tipo": "tarjeta",
+    "prefijos": [],
+    "marca": "edenred",
+    "web": "edenred.es",
+    "logo": "logos/edenred.svg"
+  },
+  {
+    "id": "espana-duero-es",
+    "nombre": "España Duero",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "2108"
+    ],
+    "marca": "espana-duero",
+    "web": "espanaduero.es",
+    "logo": "logos/espana-duero.png"
+  },
+  {
+    "id": "evo-banco-es",
+    "nombre": "EVO Banco",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0239"
+    ],
+    "marca": "evo-banco",
+    "web": "evobanco.com",
+    "logo": "logos/evo-banco.svg"
+  },
+  {
+    "id": "ibercaja-es",
+    "nombre": "Ibercaja",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "2085"
+    ],
+    "marca": "ibercaja",
+    "web": "ibercaja.es",
+    "logo": "logos/ibercaja.svg"
+  },
+  {
+    "id": "iberia-cards-es",
+    "nombre": "Iberia Cards",
+    "pais": "ES",
+    "tipo": "tarjeta",
+    "prefijos": [],
+    "marca": "iberia-cards",
+    "web": "iberiacards.es",
+    "logo": "logos/iberia-cards.png"
+  },
+  {
+    "id": "imagin-es",
+    "nombre": "imagin",
+    "pais": "ES",
+    "tipo": "neobanco",
+    "prefijos": [
+      "2100"
+    ],
+    "marca": "imagin",
+    "web": "imagin.com",
+    "logo": "logos/imagin.svg"
+  },
+  {
+    "id": "ing-es",
+    "nombre": "ING",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "1465"
+    ],
+    "marca": "ing",
+    "web": "ing.es",
+    "logo": "logos/ing.svg"
+  },
+  {
+    "id": "inversis-es",
+    "nombre": "Inversis",
+    "pais": "ES",
+    "tipo": "inversion",
+    "prefijos": [
+      "0232"
+    ],
+    "marca": "inversis",
+    "web": "inversis.com",
+    "logo": "logos/inversis.svg"
+  },
+  {
+    "id": "kutxabank-es",
+    "nombre": "Kutxabank",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "2095"
+    ],
+    "marca": "kutxabank",
+    "web": "kutxabank.es",
+    "logo": "logos/kutxabank.svg"
+  },
+  {
+    "id": "liberbank-es",
+    "nombre": "Liberbank",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "2048"
+    ],
+    "marca": "liberbank",
+    "web": "liberbank.es",
+    "logo": "logos/liberbank.svg"
+  },
+  {
+    "id": "banco-mediolanum-es",
+    "nombre": "Banco Mediolanum",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0186"
+    ],
+    "marca": "banco-mediolanum",
+    "web": "bancomediolanum.es",
+    "logo": "logos/banco-mediolanum.svg"
+  },
+  {
+    "id": "oficina-directa-es",
+    "nombre": "Oficina Directa",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0238"
+    ],
+    "marca": "oficina-directa",
+    "web": "oficinadirecta.com",
+    "logo": "logos/oficina-directa.png"
+  },
+  {
+    "id": "openbank-es",
+    "nombre": "Openbank",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0073"
+    ],
+    "marca": "openbank",
+    "web": "openbank.es",
+    "logo": "logos/openbank.svg"
+  },
+  {
+    "id": "banco-pastor-es",
+    "nombre": "Banco Pastor",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0238"
+    ],
+    "marca": "banco-pastor",
+    "web": "bancopastor.es",
+    "logo": "logos/banco-pastor.png"
+  },
+  {
+    "id": "banco-pichincha-es",
+    "nombre": "Banco Pichincha",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0235"
+    ],
+    "marca": "banco-pichincha",
+    "web": "bancopichincha.es",
+    "logo": "logos/banco-pichincha.svg"
+  },
+  {
+    "id": "banco-popular-es",
+    "nombre": "Banco Popular",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0075"
+    ],
+    "marca": "banco-popular",
+    "web": "bancopopular.es",
+    "logo": "logos/banco-popular.svg"
+  },
+  {
+    "id": "popular-banca-privada-es",
+    "nombre": "Popular Banca Privada",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0233"
+    ],
+    "marca": "popular-banca-privada",
+    "web": "popularbancaprivada.es",
+    "logo": "logos/popular-banca-privada.png"
+  },
+  {
+    "id": "renta-4-banco-es",
+    "nombre": "Renta 4 Banco",
+    "pais": "ES",
+    "tipo": "inversion",
+    "prefijos": [
+      "0083"
+    ],
+    "marca": "renta-4-banco",
+    "web": "renta4banco.com",
+    "logo": "logos/renta-4-banco.svg"
+  },
+  {
+    "id": "caixa-rural-torrent-es",
+    "nombre": "Caixa Rural Torrent",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "3118"
+    ],
+    "marca": "caixa-rural-torrent",
+    "web": "grupocooperativocajamar.es/ruraltorrent",
+    "logo": "logos/caixa-rural-torrent.svg"
+  },
+  {
+    "id": "ruralvia-grupo-caja-rural-es",
+    "nombre": "Ruralvía (Grupo Caja Rural)",
+    "pais": "ES",
+    "tipo": "cooperativa",
+    "prefijos": [],
+    "marca": "ruralvia-grupo-caja-rural",
+    "web": "ruralvia.com",
+    "logo": "logos/ruralvia-grupo-caja-rural.svg"
+  },
+  {
+    "id": "banco-sabadell-es",
+    "nombre": "Banco Sabadell",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0081"
+    ],
+    "marca": "banco-sabadell",
+    "web": "bancsabadell.com",
+    "logo": "logos/banco-sabadell.svg"
+  },
+  {
+    "id": "banco-santander-es",
+    "nombre": "Banco Santander",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0049"
+    ],
+    "marca": "banco-santander",
+    "web": "bancosantander.es",
+    "logo": "logos/banco-santander.svg"
+  },
+  {
+    "id": "self-bank-singular-bank-es",
+    "nombre": "Self Bank (Singular Bank)",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "1490"
+    ],
+    "marca": "self-bank-singular-bank",
+    "web": "selfbank.es",
+    "logo": "logos/self-bank-singular-bank.svg"
+  },
+  {
+    "id": "solred-es",
+    "nombre": "Solred",
+    "pais": "ES",
+    "tipo": "tarjeta",
+    "prefijos": [],
+    "marca": "solred",
+    "web": "repsol.es",
+    "logo": "logos/solred.svg"
+  },
+  {
+    "id": "targobank-es",
+    "nombre": "Targobank",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0216"
+    ],
+    "marca": "targobank",
+    "web": "targobank.es",
+    "logo": "logos/targobank.svg"
+  },
+  {
+    "id": "triodos-bank-es",
+    "nombre": "Triodos Bank",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "1491"
+    ],
+    "marca": "triodos-bank",
+    "web": "triodos.es",
+    "logo": "logos/triodos-bank.svg"
+  },
+  {
+    "id": "unicaja-es",
+    "nombre": "Unicaja",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "2103"
+    ],
+    "marca": "unicaja",
+    "web": "unicajabanco.es",
+    "logo": "logos/unicaja.svg"
+  },
+  {
+    "id": "uno-e-es",
+    "nombre": "uno-e",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0227"
+    ],
+    "marca": "uno-e",
+    "web": "unoe.com",
+    "logo": "logos/uno-e.svg"
+  },
+  {
+    "id": "western-union-es",
+    "nombre": "Western Union",
+    "pais": "ES",
+    "tipo": "pagos",
+    "prefijos": [],
+    "marca": "western-union",
+    "web": "westernunion.com",
+    "logo": "logos/western-union.svg"
+  },
+  {
+    "id": "wizink-es",
+    "nombre": "WiZink",
+    "pais": "ES",
+    "tipo": "banco",
+    "prefijos": [
+      "0229"
+    ],
+    "marca": "wizink",
+    "web": "wizink.es",
+    "logo": "logos/wizink.svg"
+  },
+  {
+    "id": "qonto-es",
+    "nombre": "Qonto",
+    "pais": "ES",
+    "tipo": "neobanco",
+    "prefijos": [
+      "6713"
+    ],
+    "marca": "qonto",
+    "web": "qonto.com",
+    "logo": "logos/qonto.svg"
+  },
+  {
+    "id": "revolut-es",
+    "nombre": "Revolut",
+    "pais": "ES",
+    "tipo": "neobanco",
+    "prefijos": [
+      "1583"
+    ],
+    "marca": "revolut",
+    "web": "revolut.com",
+    "logo": "logos/revolut.svg"
+  },
+  {
+    "id": "paypal-es",
+    "nombre": "PayPal",
+    "pais": "ES",
+    "tipo": "pagos",
+    "prefijos": [],
+    "marca": "paypal",
+    "web": "paypal.com",
+    "logo": "logos/paypal.svg"
+  },
+  {
+    "id": "stripe-es",
+    "nombre": "Stripe",
+    "pais": "ES",
+    "tipo": "pagos",
+    "prefijos": [],
+    "marca": "stripe",
+    "web": "stripe.com",
+    "logo": "logos/stripe.svg"
+  },
+  {
+    "id": "hypovereinsbank-de",
+    "nombre": "HypoVereinsbank",
+    "pais": "DE",
+    "tipo": "banco",
+    "prefijos": [],
+    "marca": "hypovereinsbank",
+    "web": "hypovereinsbank.de",
+    "logo": "logos/hypovereinsbank.svg"
+  },
+  {
+    "id": "commerzbank-de",
+    "nombre": "Commerzbank",
+    "pais": "DE",
+    "tipo": "banco",
+    "prefijos": [],
+    "marca": "commerzbank",
+    "web": "commerzbank.de",
+    "logo": "logos/commerzbank.svg"
+  },
+  {
+    "id": "deutsche-bank-de",
+    "nombre": "Deutsche Bank",
+    "pais": "DE",
+    "tipo": "banco",
+    "prefijos": [],
+    "marca": "deutsche-bank",
+    "web": "deutsche-bank.de",
+    "logo": "logos/deutsche-bank.svg"
+  },
+  {
+    "id": "dkb-de",
+    "nombre": "DKB",
+    "pais": "DE",
+    "tipo": "banco",
+    "prefijos": [
+      "12030000"
+    ],
+    "marca": "dkb",
+    "web": "dkb.de",
+    "logo": "logos/dkb.svg"
+  },
+  {
+    "id": "mittelbrandenburgische-sparkasse-de",
+    "nombre": "Mittelbrandenburgische Sparkasse",
+    "pais": "DE",
+    "tipo": "caja_ahorros",
+    "prefijos": [
+      "16050000"
+    ],
+    "marca": "mittelbrandenburgische-sparkasse",
+    "web": "mbs.de",
+    "logo": "logos/mittelbrandenburgische-sparkasse.svg"
+  },
+  {
+    "id": "berliner-sparkasse-de",
+    "nombre": "Berliner Sparkasse",
+    "pais": "DE",
+    "tipo": "caja_ahorros",
+    "prefijos": [
+      "10050000"
+    ],
+    "marca": "berliner-sparkasse",
+    "web": "berliner-sparkasse.de",
+    "logo": "logos/berliner-sparkasse.svg"
+  },
+  {
+    "id": "sparkasse-kolnbonn-de",
+    "nombre": "Sparkasse KölnBonn",
+    "pais": "DE",
+    "tipo": "caja_ahorros",
+    "prefijos": [
+      "37050198",
+      "38050000"
+    ],
+    "marca": "sparkasse-kolnbonn",
+    "web": "sparkasse-koelnbonn.de",
+    "logo": "logos/sparkasse-kolnbonn.svg"
+  },
+  {
+    "id": "n26-de",
+    "nombre": "N26",
+    "pais": "DE",
+    "tipo": "neobanco",
+    "prefijos": [
+      "10011001"
+    ],
+    "marca": "n26",
+    "web": "n26.com",
+    "logo": "logos/n26.svg"
+  },
+  {
+    "id": "revolut-de",
+    "nombre": "Revolut",
+    "pais": "DE",
+    "tipo": "neobanco",
+    "prefijos": [
+      "10010178"
+    ],
+    "marca": "revolut",
+    "web": "revolut.com",
+    "logo": "logos/revolut.svg"
+  },
+  {
+    "id": "american-express-de",
+    "nombre": "American Express",
+    "pais": "DE",
+    "tipo": "tarjeta",
+    "prefijos": [],
+    "marca": "american-express",
+    "web": "americanexpress.com",
+    "logo": "logos/american-express.svg"
+  },
+  {
+    "id": "first-direct-gb",
+    "nombre": "first direct",
+    "pais": "GB",
+    "tipo": "banco",
+    "prefijos": [
+      "HBUK",
+      "MIDL"
+    ],
+    "marca": "first-direct",
+    "web": "firstdirect.com",
+    "logo": "logos/first-direct.svg"
+  },
+  {
+    "id": "tsb-gb",
+    "nombre": "TSB",
+    "pais": "GB",
+    "tipo": "banco",
+    "prefijos": [
+      "TSBS"
+    ],
+    "marca": "tsb",
+    "web": "tsb.co.uk",
+    "logo": "logos/tsb.svg"
+  },
+  {
+    "id": "bank-of-scotland-gb",
+    "nombre": "Bank of Scotland",
+    "pais": "GB",
+    "tipo": "banco",
+    "prefijos": [
+      "BOFS"
+    ],
+    "marca": "bank-of-scotland",
+    "web": "bankofscotland.co.uk",
+    "logo": "logos/bank-of-scotland.svg"
+  },
+  {
+    "id": "bank-of-ireland-uk-gb",
+    "nombre": "Bank of Ireland UK",
+    "pais": "GB",
+    "tipo": "banco",
+    "prefijos": [
+      "BOFI"
+    ],
+    "marca": "bank-of-ireland-uk",
+    "web": "bankofirelanduk.com",
+    "logo": "logos/bank-of-ireland-uk.svg"
+  },
+  {
+    "id": "natwest-gb",
+    "nombre": "NatWest",
+    "pais": "GB",
+    "tipo": "banco",
+    "prefijos": [
+      "NWBK"
+    ],
+    "marca": "natwest",
+    "web": "natwest.com",
+    "logo": "logos/natwest.svg"
+  },
+  {
+    "id": "hsbc-uk-gb",
+    "nombre": "HSBC UK",
+    "pais": "GB",
+    "tipo": "banco",
+    "prefijos": [
+      "HBUK"
+    ],
+    "marca": "hsbc",
+    "web": "hsbc.co.uk",
+    "logo": "logos/hsbc.svg"
+  },
+  {
+    "id": "royal-bank-of-scotland-gb",
+    "nombre": "Royal Bank of Scotland",
+    "pais": "GB",
+    "tipo": "banco",
+    "prefijos": [
+      "RBOS"
+    ],
+    "marca": "royal-bank-of-scotland",
+    "web": "rbs.co.uk",
+    "logo": "logos/royal-bank-of-scotland.svg"
+  },
+  {
+    "id": "barclaycard-gb",
+    "nombre": "Barclaycard",
+    "pais": "GB",
+    "tipo": "tarjeta",
+    "prefijos": [],
+    "marca": "barclaycard",
+    "web": "barclaycard.co.uk",
+    "logo": "logos/barclaycard.svg"
+  },
+  {
+    "id": "barclays-gb",
+    "nombre": "Barclays",
+    "pais": "GB",
+    "tipo": "banco",
+    "prefijos": [
+      "BUKB",
+      "BARC"
+    ],
+    "marca": "barclays",
+    "web": "barclays.co.uk",
+    "logo": "logos/barclays.svg"
+  },
+  {
+    "id": "lloyds-bank-gb",
+    "nombre": "Lloyds Bank",
+    "pais": "GB",
+    "tipo": "banco",
+    "prefijos": [
+      "LOYD"
+    ],
+    "marca": "lloyds-bank",
+    "web": "lloydsbank.com",
+    "logo": "logos/lloyds-bank.svg"
+  },
+  {
+    "id": "halifax-gb",
+    "nombre": "Halifax",
+    "pais": "GB",
+    "tipo": "banco",
+    "prefijos": [
+      "HLFX"
+    ],
+    "marca": "halifax",
+    "web": "halifax.co.uk",
+    "logo": "logos/halifax.svg"
+  },
+  {
+    "id": "nationwide-gb",
+    "nombre": "Nationwide",
+    "pais": "GB",
+    "tipo": "caja_ahorros",
+    "prefijos": [
+      "NAIA"
+    ],
+    "marca": "nationwide",
+    "web": "nationwide.co.uk",
+    "logo": "logos/nationwide.svg"
+  },
+  {
+    "id": "revolut-gb",
+    "nombre": "Revolut",
+    "pais": "GB",
+    "tipo": "neobanco",
+    "prefijos": [
+      "REVO"
+    ],
+    "marca": "revolut",
+    "web": "revolut.com",
+    "logo": "logos/revolut.svg"
+  },
+  {
+    "id": "ulster-bank-gb",
+    "nombre": "Ulster Bank",
+    "pais": "GB",
+    "tipo": "banco",
+    "prefijos": [
+      "ULSB"
+    ],
+    "marca": "ulster-bank",
+    "web": "ulsterbank.co.uk",
+    "logo": "logos/ulster-bank.svg"
+  },
+  {
+    "id": "mbna-gb",
+    "nombre": "MBNA",
+    "pais": "GB",
+    "tipo": "tarjeta",
+    "prefijos": [],
+    "marca": "mbna",
+    "web": "mbna.co.uk",
+    "logo": "logos/mbna.svg"
+  },
+  {
+    "id": "american-express-gb",
+    "nombre": "American Express",
+    "pais": "GB",
+    "tipo": "tarjeta",
+    "prefijos": [],
+    "marca": "american-express",
+    "web": "americanexpress.com",
+    "logo": "logos/american-express.svg"
+  },
+  {
+    "id": "banque-bcp-fr",
+    "nombre": "Banque BCP",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "12579"
+    ],
+    "marca": "banque-bcp",
+    "web": "banquebcp.fr",
+    "logo": "logos/banque-bcp.png"
+  },
+  {
+    "id": "bnp-paribas-fr",
+    "nombre": "BNP Paribas",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "30004"
+    ],
+    "marca": "bnp-paribas",
+    "web": "bnpparibas.fr",
+    "logo": "logos/bnp-paribas.svg"
+  },
+  {
+    "id": "bnp-paribas-antilles-guyane-fr",
+    "nombre": "BNP Paribas Antilles-Guyane",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "13088"
+    ],
+    "marca": "bnp-paribas",
+    "web": "bnpparibas.fr",
+    "logo": "logos/bnp-paribas.svg"
+  },
+  {
+    "id": "bnp-paribas-reunion-fr",
+    "nombre": "BNP Paribas Réunion",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "41919"
+    ],
+    "marca": "bnp-paribas",
+    "web": "bnpparibas.fr",
+    "logo": "logos/bnp-paribas.svg"
+  },
+  {
+    "id": "dispobank-fr",
+    "nombre": "DispoBank",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [],
+    "marca": "dispobank",
+    "web": "dispobank.fr",
+    "logo": null
+  },
+  {
+    "id": "shine-fr",
+    "nombre": "Shine",
+    "pais": "FR",
+    "tipo": "neobanco",
+    "prefijos": [
+      "17418"
+    ],
+    "marca": "shine",
+    "web": "shine.fr",
+    "logo": "logos/shine.svg"
+  },
+  {
+    "id": "banque-casino-floa-fr",
+    "nombre": "Banque Casino (Floa)",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "14628"
+    ],
+    "marca": "banque-casino-floa",
+    "web": "floabank.fr",
+    "logo": "logos/banque-casino-floa.svg"
+  },
+  {
+    "id": "bred-banque-populaire-fr",
+    "nombre": "BRED Banque Populaire",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "10107"
+    ],
+    "marca": "bred-banque-populaire",
+    "web": "bred.fr",
+    "logo": "logos/bred-banque-populaire.png"
+  },
+  {
+    "id": "societe-marseillaise-de-credit-fr",
+    "nombre": "Société Marseillaise de Crédit",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "30077"
+    ],
+    "marca": "societe-marseillaise-de-credit",
+    "web": "smc.fr",
+    "logo": "logos/societe-marseillaise-de-credit.svg"
+  },
+  {
+    "id": "credit-maritime-fr",
+    "nombre": "Crédit Maritime",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [],
+    "marca": "credit-maritime",
+    "web": "creditmaritime.fr",
+    "logo": "logos/credit-maritime.png"
+  },
+  {
+    "id": "hello-bank-fr",
+    "nombre": "Hello bank!",
+    "pais": "FR",
+    "tipo": "neobanco",
+    "prefijos": [
+      "30004"
+    ],
+    "marca": "hello-bank",
+    "web": "hellobank.fr",
+    "logo": "logos/hello-bank.svg"
+  },
+  {
+    "id": "banque-laydernier-fr",
+    "nombre": "Banque Laydernier",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "10228"
+    ],
+    "marca": "banque-laydernier",
+    "web": "banque-laydernier.fr",
+    "logo": "logos/banque-laydernier.svg"
+  },
+  {
+    "id": "milleis-banque-fr",
+    "nombre": "Milleis Banque",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "24599"
+    ],
+    "marca": "milleis-banque",
+    "web": "milleis.fr",
+    "logo": "logos/milleis-banque.svg"
+  },
+  {
+    "id": "banque-chalus-fr",
+    "nombre": "Banque Chalus",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "10188"
+    ],
+    "marca": "banque-chalus",
+    "web": "banque-chalus.fr",
+    "logo": "logos/banque-chalus.svg"
+  },
+  {
+    "id": "cic-fr",
+    "nombre": "CIC",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "30066"
+    ],
+    "marca": "cic",
+    "web": "cic.fr",
+    "logo": "logos/cic.svg"
+  },
+  {
+    "id": "carrefour-banque-fr",
+    "nombre": "Carrefour Banque",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "19870"
+    ],
+    "marca": "carrefour-banque",
+    "web": "carrefour-banque.fr",
+    "logo": "logos/carrefour-banque.png"
+  },
+  {
+    "id": "unilend-fr",
+    "nombre": "Unilend",
+    "pais": "FR",
+    "tipo": "inversion",
+    "prefijos": [],
+    "marca": "unilend",
+    "web": "unilend.fr",
+    "logo": "logos/unilend.png"
+  },
+  {
+    "id": "axa-banque-fr",
+    "nombre": "AXA Banque",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "12548"
+    ],
+    "marca": "axa-banque",
+    "web": "axabanque.fr",
+    "logo": "logos/axa-banque.svg"
+  },
+  {
+    "id": "nickel-fr",
+    "nombre": "Nickel",
+    "pais": "FR",
+    "tipo": "neobanco",
+    "prefijos": [
+      "16598"
+    ],
+    "marca": "nickel",
+    "web": "nickel.eu",
+    "logo": "logos/nickel.svg"
+  },
+  {
+    "id": "banque-sbe-fr",
+    "nombre": "Banque SBE",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "17679"
+    ],
+    "marca": "banque-sbe",
+    "web": "netsbe.fr",
+    "logo": "logos/banque-sbe.png"
+  },
+  {
+    "id": "societe-generale-fr",
+    "nombre": "Société Générale",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "30003"
+    ],
+    "marca": "societe-generale",
+    "web": "societegenerale.fr",
+    "logo": "logos/societe-generale.svg"
+  },
+  {
+    "id": "hsbc-france-fr",
+    "nombre": "HSBC France",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "30056"
+    ],
+    "marca": "hsbc",
+    "web": "hsbc.fr",
+    "logo": "logos/hsbc.svg"
+  },
+  {
+    "id": "banque-transatlantique-fr",
+    "nombre": "Banque Transatlantique",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "30568"
+    ],
+    "marca": "banque-transatlantique",
+    "web": "banquetransatlantique.com",
+    "logo": "logos/banque-transatlantique.svg"
+  },
+  {
+    "id": "boursorama-boursobank-fr",
+    "nombre": "Boursorama (BoursoBank)",
+    "pais": "FR",
+    "tipo": "neobanco",
+    "prefijos": [
+      "40618"
+    ],
+    "marca": "boursorama-boursobank",
+    "web": "boursobank.com",
+    "logo": "logos/boursorama-boursobank.svg"
+  },
+  {
+    "id": "credit-cooperatif-fr",
+    "nombre": "Crédit Coopératif",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "42559"
+    ],
+    "marca": "credit-cooperatif",
+    "web": "credit-cooperatif.coop",
+    "logo": "logos/credit-cooperatif.png"
+  },
+  {
+    "id": "banque-rhone-alpes-fr",
+    "nombre": "Banque Rhône-Alpes",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "10468"
+    ],
+    "marca": "banque-rhone-alpes",
+    "web": "banque-rhone-alpes.fr",
+    "logo": "logos/banque-rhone-alpes.svg"
+  },
+  {
+    "id": "credit-mutuel-fr",
+    "nombre": "Crédit Mutuel",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "10278"
+    ],
+    "marca": "credit-mutuel",
+    "web": "creditmutuel.fr",
+    "logo": "logos/credit-mutuel.svg"
+  },
+  {
+    "id": "credit-mutuel-massif-central-fr",
+    "nombre": "Crédit Mutuel Massif Central",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "10278"
+    ],
+    "marca": "credit-mutuel",
+    "web": "creditmutuel.fr",
+    "logo": "logos/credit-mutuel.svg"
+  },
+  {
+    "id": "credit-mutuel-antilles-guyane-fr",
+    "nombre": "Crédit Mutuel Antilles-Guyane",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "10278"
+    ],
+    "marca": "credit-mutuel",
+    "web": "creditmutuel.fr",
+    "logo": "logos/credit-mutuel.svg"
+  },
+  {
+    "id": "credit-mutuel-de-bretagne-fr",
+    "nombre": "Crédit Mutuel de Bretagne",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "15589"
+    ],
+    "marca": "credit-mutuel",
+    "web": "cmb.fr",
+    "logo": "logos/credit-mutuel.svg"
+  },
+  {
+    "id": "credit-mutuel-du-sud-ouest-fr",
+    "nombre": "Crédit Mutuel du Sud-Ouest",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "15589"
+    ],
+    "marca": "credit-mutuel",
+    "web": "cmso.com",
+    "logo": "logos/credit-mutuel.svg"
+  },
+  {
+    "id": "credit-mutuel-maine-anjou-basse-normandie-fr",
+    "nombre": "Crédit Mutuel Maine-Anjou, Basse-Normandie",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "15489"
+    ],
+    "marca": "credit-mutuel",
+    "web": "creditmutuel.fr",
+    "logo": "logos/credit-mutuel.svg"
+  },
+  {
+    "id": "credit-mutuel-nord-europe-fr",
+    "nombre": "Crédit Mutuel Nord Europe",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "15629"
+    ],
+    "marca": "credit-mutuel",
+    "web": "creditmutuel.fr",
+    "logo": "logos/credit-mutuel.svg"
+  },
+  {
+    "id": "credit-mutuel-ocean-fr",
+    "nombre": "Crédit Mutuel Océan",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "15519"
+    ],
+    "marca": "credit-mutuel",
+    "web": "creditmutuel.fr",
+    "logo": "logos/credit-mutuel.svg"
+  },
+  {
+    "id": "banque-de-la-reunion-fr",
+    "nombre": "Banque de la Réunion",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [],
+    "marca": "banque-de-la-reunion",
+    "web": "banquedelareunion.fr",
+    "logo": "logos/banque-de-la-reunion.png"
+  },
+  {
+    "id": "lcl-fr",
+    "nombre": "LCL",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "30002"
+    ],
+    "marca": "lcl",
+    "web": "lcl.fr",
+    "logo": "logos/lcl.svg"
+  },
+  {
+    "id": "banque-courtois-fr",
+    "nombre": "Banque Courtois",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "10268"
+    ],
+    "marca": "banque-courtois",
+    "web": "banque-courtois.fr",
+    "logo": "logos/banque-courtois.svg"
+  },
+  {
+    "id": "c-zam-fr",
+    "nombre": "C-zam",
+    "pais": "FR",
+    "tipo": "neobanco",
+    "prefijos": [],
+    "marca": "c-zam",
+    "web": "compteczam.fr",
+    "logo": null
+  },
+  {
+    "id": "bforbank-fr",
+    "nombre": "BforBank",
+    "pais": "FR",
+    "tipo": "neobanco",
+    "prefijos": [
+      "16218"
+    ],
+    "marca": "bforbank",
+    "web": "bforbank.com",
+    "logo": "logos/bforbank.svg"
+  },
+  {
+    "id": "orange-bank-fr",
+    "nombre": "Orange Bank",
+    "pais": "FR",
+    "tipo": "neobanco",
+    "prefijos": [
+      "18370"
+    ],
+    "marca": "orange-bank",
+    "web": "orangebank.fr",
+    "logo": "logos/orange-bank.svg"
+  },
+  {
+    "id": "groupama-banque-fr",
+    "nombre": "Groupama Banque",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "18370"
+    ],
+    "marca": "groupama-banque",
+    "web": "groupama.fr",
+    "logo": "logos/groupama-banque.svg"
+  },
+  {
+    "id": "yomoni-fr",
+    "nombre": "Yomoni",
+    "pais": "FR",
+    "tipo": "inversion",
+    "prefijos": [],
+    "marca": "yomoni",
+    "web": "yomoni.fr",
+    "logo": "logos/yomoni.svg"
+  },
+  {
+    "id": "oney-banque-fr",
+    "nombre": "Oney Banque",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "12869"
+    ],
+    "marca": "oney-banque",
+    "web": "oney.fr",
+    "logo": "logos/oney-banque.svg"
+  },
+  {
+    "id": "american-express-fr",
+    "nombre": "American Express",
+    "pais": "FR",
+    "tipo": "tarjeta",
+    "prefijos": [],
+    "marca": "american-express",
+    "web": "americanexpress.com",
+    "logo": "logos/american-express.svg"
+  },
+  {
+    "id": "banque-de-savoie-fr",
+    "nombre": "Banque de Savoie",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "10548"
+    ],
+    "marca": "banque-de-savoie",
+    "web": "banque-de-savoie.fr",
+    "logo": "logos/banque-de-savoie.png"
+  },
+  {
+    "id": "qonto-fr",
+    "nombre": "Qonto",
+    "pais": "FR",
+    "tipo": "neobanco",
+    "prefijos": [
+      "16958"
+    ],
+    "marca": "qonto",
+    "web": "qonto.com",
+    "logo": "logos/qonto.svg"
+  },
+  {
+    "id": "ing-fr",
+    "nombre": "ING",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "30438"
+    ],
+    "marca": "ing",
+    "web": "ing.fr",
+    "logo": "logos/ing.svg"
+  },
+  {
+    "id": "credit-agricole-val-de-france-fr",
+    "nombre": "Crédit Agricole Val de France",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "14406"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-nord-est-fr",
+    "nombre": "Crédit Agricole Nord Est",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "10206"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-lorraine-fr",
+    "nombre": "Crédit Agricole Lorraine",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "16106"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-franche-comte-fr",
+    "nombre": "Crédit Agricole Franche-Comté",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "12506"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-pyrenees-gascogne-fr",
+    "nombre": "Crédit Agricole Pyrénées Gascogne",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "16906"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-brie-picardie-fr",
+    "nombre": "Crédit Agricole Brie Picardie",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "18706"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-alsace-vosges-fr",
+    "nombre": "Crédit Agricole Alsace Vosges",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "17206"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-ile-de-france-fr",
+    "nombre": "Crédit Agricole Ile-de-France",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "18206"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-touraine-poitou-fr",
+    "nombre": "Crédit Agricole Touraine Poitou",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "19406"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-toulouse-31-fr",
+    "nombre": "Crédit Agricole Toulouse 31",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "13106"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-sud-rhone-alpes-fr",
+    "nombre": "Crédit Agricole Sud Rhône Alpes",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "13906"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-sud-mediterranee-fr",
+    "nombre": "Crédit Agricole Sud Méditerranée",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "17106"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-reunion-fr",
+    "nombre": "Crédit Agricole Réunion",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "19906"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-provence-cote-d-azur-fr",
+    "nombre": "Crédit Agricole Provence Côte d'Azur",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "19106"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-normandie-seine-fr",
+    "nombre": "Crédit Agricole Normandie Seine",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "18306"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-normandie-fr",
+    "nombre": "Crédit Agricole Normandie",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "16606"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-nord-midi-pyrenees-fr",
+    "nombre": "Crédit Agricole Nord Midi-Pyrénées",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "11206"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-nord-de-france-fr",
+    "nombre": "Crédit Agricole Nord de France",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "16706"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-morbihan-fr",
+    "nombre": "Crédit Agricole Morbihan",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "16006"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-charente-maritime-deux-sevres-fr",
+    "nombre": "Crédit Agricole Charente-Maritime Deux-Sèvres",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "11706"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-martinique-guyane-fr",
+    "nombre": "Crédit Agricole Martinique-Guyane",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "19806"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-loire-haute-loire-fr",
+    "nombre": "Crédit Agricole Loire Haute-Loire",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "14506"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-languedoc-fr",
+    "nombre": "Crédit Agricole Languedoc",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "13506"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-ille-et-vilaine-fr",
+    "nombre": "Crédit Agricole Ille-et-Vilaine",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "13606"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-guadeloupe-fr",
+    "nombre": "Crédit Agricole Guadeloupe",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "14006"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-finistere-fr",
+    "nombre": "Crédit Agricole Finistère",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "12906"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-cotes-d-armor-fr",
+    "nombre": "Crédit Agricole Côtes d'Armor",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "12206"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-corse-fr",
+    "nombre": "Crédit Agricole Corse",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "12006"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-charente-perigord-fr",
+    "nombre": "Crédit Agricole Charente-Périgord",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "12406"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-champagne-bourgogne-fr",
+    "nombre": "Crédit Agricole Champagne-Bourgogne",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "11006"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-centre-ouest-fr",
+    "nombre": "Crédit Agricole Centre-Ouest",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "19506"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-centre-france-fr",
+    "nombre": "Crédit Agricole Centre France",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "16806"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-centre-est-fr",
+    "nombre": "Crédit Agricole Centre-Est",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "17806"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-atlantique-vendee-fr",
+    "nombre": "Crédit Agricole Atlantique Vendée",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "14706"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-anjou-maine-fr",
+    "nombre": "Crédit Agricole Anjou Maine",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "17906"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-alpes-provence-fr",
+    "nombre": "Crédit Agricole Alpes Provence",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "11306"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-centre-loire-fr",
+    "nombre": "Crédit Agricole Centre Loire",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "14806"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-aquitaine-fr",
+    "nombre": "Crédit Agricole Aquitaine",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "13306"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "credit-agricole-des-savoie-fr",
+    "nombre": "Crédit Agricole des Savoie",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "18106"
+    ],
+    "marca": "credit-agricole",
+    "web": "credit-agricole.fr",
+    "logo": "logos/credit-agricole.svg"
+  },
+  {
+    "id": "banque-populaire-du-sud-fr",
+    "nombre": "Banque Populaire du Sud",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "16607"
+    ],
+    "marca": "banque-populaire",
+    "web": "banquepopulaire.fr",
+    "logo": "logos/banque-populaire.svg"
+  },
+  {
+    "id": "banque-populaire-mediterranee-fr",
+    "nombre": "Banque Populaire Méditerranée",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "14607"
+    ],
+    "marca": "banque-populaire",
+    "web": "banquepopulaire.fr",
+    "logo": "logos/banque-populaire.svg"
+  },
+  {
+    "id": "banque-populaire-grand-ouest-fr",
+    "nombre": "Banque Populaire Grand Ouest",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "13807"
+    ],
+    "marca": "banque-populaire",
+    "web": "banquepopulaire.fr",
+    "logo": "logos/banque-populaire.svg"
+  },
+  {
+    "id": "banque-populaire-du-nord-fr",
+    "nombre": "Banque Populaire du Nord",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "13507"
+    ],
+    "marca": "banque-populaire",
+    "web": "banquepopulaire.fr",
+    "logo": "logos/banque-populaire.svg"
+  },
+  {
+    "id": "banque-populaire-alsace-lorraine-champagne-fr",
+    "nombre": "Banque Populaire Alsace Lorraine Champagne",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "14707"
+    ],
+    "marca": "banque-populaire",
+    "web": "banquepopulaire.fr",
+    "logo": "logos/banque-populaire.svg"
+  },
+  {
+    "id": "banque-populaire-bourgogne-franche-comte-fr",
+    "nombre": "Banque Populaire Bourgogne Franche-Comté",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "10807"
+    ],
+    "marca": "banque-populaire",
+    "web": "banquepopulaire.fr",
+    "logo": "logos/banque-populaire.svg"
+  },
+  {
+    "id": "banque-populaire-aquitaine-centre-atlantique-fr",
+    "nombre": "Banque Populaire Aquitaine Centre Atlantique",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "10907"
+    ],
+    "marca": "banque-populaire",
+    "web": "banquepopulaire.fr",
+    "logo": "logos/banque-populaire.svg"
+  },
+  {
+    "id": "banque-populaire-auvergne-rhone-alpes-fr",
+    "nombre": "Banque Populaire Auvergne Rhône Alpes",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "16807",
+      "11907"
+    ],
+    "marca": "banque-populaire",
+    "web": "banquepopulaire.fr",
+    "logo": "logos/banque-populaire.svg"
+  },
+  {
+    "id": "banque-populaire-occitane-fr",
+    "nombre": "Banque Populaire Occitane",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "17807"
+    ],
+    "marca": "banque-populaire",
+    "web": "banquepopulaire.fr",
+    "logo": "logos/banque-populaire.svg"
+  },
+  {
+    "id": "banque-populaire-rives-de-paris-fr",
+    "nombre": "Banque Populaire Rives de Paris",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "10207"
+    ],
+    "marca": "banque-populaire",
+    "web": "banquepopulaire.fr",
+    "logo": "logos/banque-populaire.svg"
+  },
+  {
+    "id": "banque-populaire-val-de-france-fr",
+    "nombre": "Banque Populaire Val de France",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [
+      "18707"
+    ],
+    "marca": "banque-populaire",
+    "web": "banquepopulaire.fr",
+    "logo": "logos/banque-populaire.svg"
+  },
+  {
+    "id": "arkea-banque-privee-fr",
+    "nombre": "Arkéa Banque Privée",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [],
+    "marca": "arkea-banque-privee",
+    "web": "arkeabanqueprivee.fr",
+    "logo": "logos/arkea-banque-privee.svg"
+  },
+  {
+    "id": "banque-nuger-fr",
+    "nombre": "Banque Nuger",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "13489"
+    ],
+    "marca": "banque-nuger",
+    "web": "banque-nuger.fr",
+    "logo": "logos/banque-nuger.png"
+  },
+  {
+    "id": "la-banque-postale-fr",
+    "nombre": "La Banque Postale",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "20041"
+    ],
+    "marca": "la-banque-postale",
+    "web": "labanquepostale.fr",
+    "logo": "logos/la-banque-postale.svg"
+  },
+  {
+    "id": "credit-du-nord-fr",
+    "nombre": "Crédit du Nord",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "30076"
+    ],
+    "marca": "credit-du-nord",
+    "web": "credit-du-nord.fr",
+    "logo": "logos/credit-du-nord.svg"
+  },
+  {
+    "id": "caisse-d-epargne-fr",
+    "nombre": "Caisse d'Epargne",
+    "pais": "FR",
+    "tipo": "cooperativa",
+    "prefijos": [],
+    "marca": "caisse-d-epargne",
+    "web": "caisse-epargne.fr",
+    "logo": "logos/caisse-d-epargne.svg"
+  },
+  {
+    "id": "natixis-interepargne-fr",
+    "nombre": "Natixis Interépargne",
+    "pais": "FR",
+    "tipo": "inversion",
+    "prefijos": [
+      "14948"
+    ],
+    "marca": "natixis-interepargne",
+    "web": "interepargne.natixis.com",
+    "logo": "logos/natixis-interepargne.svg"
+  },
+  {
+    "id": "banque-tarneaud-fr",
+    "nombre": "Banque Tarneaud",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "10558"
+    ],
+    "marca": "banque-tarneaud",
+    "web": "tarneaud.fr",
+    "logo": "logos/banque-tarneaud.png"
+  },
+  {
+    "id": "banque-kolb-fr",
+    "nombre": "Banque Kolb",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "13259"
+    ],
+    "marca": "banque-kolb",
+    "web": "banque-kolb.fr",
+    "logo": "logos/banque-kolb.png"
+  },
+  {
+    "id": "fortuneo-fr",
+    "nombre": "Fortuneo",
+    "pais": "FR",
+    "tipo": "neobanco",
+    "prefijos": [
+      "14518"
+    ],
+    "marca": "fortuneo",
+    "web": "fortuneo.fr",
+    "logo": "logos/fortuneo.svg"
+  },
+  {
+    "id": "banque-palatine-fr",
+    "nombre": "Banque Palatine",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "40978"
+    ],
+    "marca": "banque-palatine",
+    "web": "palatine.fr",
+    "logo": "logos/banque-palatine.png"
+  },
+  {
+    "id": "revolut-fr",
+    "nombre": "Revolut",
+    "pais": "FR",
+    "tipo": "neobanco",
+    "prefijos": [
+      "28233"
+    ],
+    "marca": "revolut",
+    "web": "revolut.com",
+    "logo": "logos/revolut.svg"
+  },
+  {
+    "id": "monabanq-fr",
+    "nombre": "Monabanq",
+    "pais": "FR",
+    "tipo": "neobanco",
+    "prefijos": [
+      "14690"
+    ],
+    "marca": "monabanq",
+    "web": "monabanq.com",
+    "logo": "logos/monabanq.svg"
+  },
+  {
+    "id": "swisslife-banque-privee-fr",
+    "nombre": "SwissLife Banque Privée",
+    "pais": "FR",
+    "tipo": "banco",
+    "prefijos": [
+      "11238"
+    ],
+    "marca": "swisslife-banque-privee",
+    "web": "swisslifebanque.fr",
+    "logo": "logos/swisslife-banque-privee.png"
+  }
+]
