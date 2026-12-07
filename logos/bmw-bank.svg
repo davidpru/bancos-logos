@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<style>
+@keyframes zoomInOut{0%,100%,5%,95%{transform:translate(50px,50px) scale(0)}20%,80%{transform:translate(10px,10px) scale(.8)}}@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+</style>
+<defs>
+<mask id="Mask">
+<circle cx="50" cy="50" r="50" fill="#fff"></circle>
+<circle cx="50" cy="50" r="50" style="animation-name:zoomInOut;animation-duration:5.2s;animation-iteration-count:infinite;animation-timing-function:linear"></circle>
+</mask>
+</defs>
+<g style="animation-name:spin;animation-duration:1.3s;transform-origin:center;animation-iteration-count:infinite;animation-timing-function:linear" fill="currentColor" mask="url(#Mask)">
+<path d="M0 0h50v50H0zM50 50h50v50H50z"></path>
+</g>
+</svg>

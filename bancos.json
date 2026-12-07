@@ -237,7 +237,7 @@
     "id": "caixabank-consumer-finance-es",
     "nombre": "CaixaBank Consumer Finance",
     "pais": "ES",
-    "tipo": "tarjeta",
+    "tipo": "financiera",
     "prefijos": [],
     "marca": "caixabank",
     "web": "caixabankpc.com",
@@ -992,6 +992,190 @@
     "marca": "stripe",
     "web": "stripe.com",
     "logo": "logos/stripe.svg"
+  },
+  {
+    "id": "aplazame-es",
+    "nombre": "Aplazame",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [],
+    "marca": "aplazame",
+    "web": "aplazame.com",
+    "logo": "logos/aplazame.svg"
+  },
+  {
+    "id": "sequra-es",
+    "nombre": "seQura",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [],
+    "marca": "sequra",
+    "web": "sequra.com",
+    "logo": "logos/sequra.svg"
+  },
+  {
+    "id": "cofidis-es",
+    "nombre": "Cofidis",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [
+      "1543"
+    ],
+    "marca": "cofidis",
+    "web": "cofidis.es",
+    "logo": "logos/cofidis.svg"
+  },
+  {
+    "id": "santander-consumer-finance-es",
+    "nombre": "Santander Consumer Finance",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [
+      "0224"
+    ],
+    "marca": "santander-consumer-finance",
+    "web": "santanderconsumer.es",
+    "logo": "logos/santander-consumer-finance.svg"
+  },
+  {
+    "id": "cetelem-es",
+    "nombre": "Cetelem",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [
+      "0225"
+    ],
+    "marca": "cetelem",
+    "web": "cetelem.es",
+    "logo": "logos/cetelem.svg"
+  },
+  {
+    "id": "financiera-el-corte-ingles-es",
+    "nombre": "Financiera El Corte Inglés",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [],
+    "marca": "financiera-el-corte-ingles",
+    "web": "financieraelcorteingles.es",
+    "logo": "logos/financiera-el-corte-ingles.svg"
+  },
+  {
+    "id": "bankinter-consumer-finance-es",
+    "nombre": "Bankinter Consumer Finance",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [],
+    "marca": "bankinter",
+    "web": "bankinterconsumerfinance.com",
+    "logo": "logos/bankinter.svg"
+  },
+  {
+    "id": "sabadell-consumer-finance-es",
+    "nombre": "Sabadell Consumer Finance",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [],
+    "marca": "banco-sabadell",
+    "web": "sabadellconsumer.com",
+    "logo": "logos/banco-sabadell.svg"
+  },
+  {
+    "id": "oney-es",
+    "nombre": "Oney",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [],
+    "marca": "oney-banque",
+    "web": "oney.es",
+    "logo": "logos/oney-banque.svg"
+  },
+  {
+    "id": "klarna-es",
+    "nombre": "Klarna",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [],
+    "marca": "klarna",
+    "web": "klarna.com",
+    "logo": "logos/klarna.svg"
+  },
+  {
+    "id": "pepper-money-es",
+    "nombre": "Pepper Money",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [],
+    "marca": "pepper-money",
+    "web": "peppermoney.es",
+    "logo": "logos/pepper-money.svg"
+  },
+  {
+    "id": "younited-es",
+    "nombre": "Younited",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [],
+    "marca": "younited",
+    "web": "es.younited-credit.com",
+    "logo": "logos/younited.svg"
+  },
+  {
+    "id": "mobilize-financial-services-es",
+    "nombre": "Mobilize Financial Services (RCI Banque)",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [
+      "1508"
+    ],
+    "marca": "mobilize-financial-services",
+    "web": "mobilize-fs.es",
+    "logo": "logos/mobilize-financial-services.svg"
+  },
+  {
+    "id": "toyota-financial-services-es",
+    "nombre": "Toyota Financial Services",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [
+      "1487"
+    ],
+    "marca": "toyota-financial-services",
+    "web": "toyota-fs.es",
+    "logo": "logos/toyota-financial-services.svg"
+  },
+  {
+    "id": "bmw-bank-es",
+    "nombre": "BMW Bank",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [
+      "1533"
+    ],
+    "marca": "bmw-bank",
+    "web": "bmw.es",
+    "logo": "logos/bmw-bank.svg"
+  },
+  {
+    "id": "mercedes-benz-financial-services-es",
+    "nombre": "Mercedes-Benz Financial Services",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [
+      "1523"
+    ],
+    "marca": "mercedes-benz-financial-services",
+    "web": "mercedes-benz.es",
+    "logo": "logos/mercedes-benz-financial-services.svg"
+  },
+  {
+    "id": "ca-auto-bank-es",
+    "nombre": "CA Auto Bank",
+    "pais": "ES",
+    "tipo": "financiera",
+    "prefijos": [],
+    "marca": "ca-auto-bank",
+    "web": "ca-autobank.es",
+    "logo": "logos/ca-auto-bank.svg"
   },
   {
     "id": "hypovereinsbank-de",
