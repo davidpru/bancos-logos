@@ -14,6 +14,7 @@ Todo está en [`bancos.json`](bancos.json): una lista de objetos como este.
   "nombre": "Abanca",
   "pais": "ES",
   "tipo": "banco",
+  "activa": true,
   "prefijos": ["2080"],
   "marca": "abanca",
   "web": "abanca.com",
@@ -27,6 +28,7 @@ Todo está en [`bancos.json`](bancos.json): una lista de objetos como este.
 | `nombre` | Nombre comercial. |
 | `pais` | País ISO 3166-1 alfa-2 del IBAN: `ES`, `FR`, `DE` o `GB`. |
 | `tipo` | `banco`, `cooperativa`, `caja_ahorros`, `neobanco`, `financiera`, `tarjeta`, `pagos`, `inversion` o `cripto`. |
+| `activa` | `false` si la entidad fue absorbida o cerró; se mantiene para reconocer IBAN antiguos. |
 | `prefijos` | Códigos de entidad dentro del IBAN. Lista vacía si la entidad no emite IBAN propio o usa muchos códigos. |
 | `marca` | Clave de marca. Las entidades que comparten logo comparten `marca` (por ejemplo, todas las cajas regionales de Crédit Agricole). |
 | `web` | Web oficial (dominio, a veces con ruta). |

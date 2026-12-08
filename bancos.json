@@ -4,6 +4,7 @@
     "nombre": "Holded",
     "pais": "ES",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [],
     "marca": "holded",
     "web": "holded.com",
@@ -14,6 +15,7 @@
     "nombre": "N26",
     "pais": "ES",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "1563"
     ],
@@ -26,6 +28,7 @@
     "nombre": "Abanca",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "2080"
     ],
@@ -38,6 +41,7 @@
     "nombre": "ActivoBank",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "0230"
     ],
@@ -50,6 +54,7 @@
     "nombre": "American Express",
     "pais": "ES",
     "tipo": "tarjeta",
+    "activa": true,
     "prefijos": [],
     "marca": "american-express",
     "web": "americanexpress.com",
@@ -60,18 +65,33 @@
     "nombre": "Andbank",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
-      "1544"
+      "0200"
     ],
     "marca": "andbank",
     "web": "andbank.es",
     "logo": "logos/andbank.jpg"
   },
   {
+    "id": "myinvestor-es",
+    "nombre": "MyInvestor",
+    "pais": "ES",
+    "tipo": "neobanco",
+    "activa": true,
+    "prefijos": [
+      "1544"
+    ],
+    "marca": "myinvestor",
+    "web": "myinvestor.es",
+    "logo": "logos/myinvestor.svg"
+  },
+  {
     "id": "arquia-banca-es",
     "nombre": "Arquia Banca",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3183"
     ],
@@ -84,6 +104,7 @@
     "nombre": "Eurocaja Rural",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3081"
     ],
@@ -96,6 +117,7 @@
     "nombre": "Banca March",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "0061"
     ],
@@ -108,6 +130,7 @@
     "nombre": "Banca Pueyo",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "0078"
     ],
@@ -117,14 +140,15 @@
   },
   {
     "id": "banco-caminos-es",
-    "nombre": "Banco Caminos",
+    "nombre": "CBNK (antes Banco Caminos)",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "0234"
     ],
     "marca": "banco-caminos",
-    "web": "bancocaminos.es",
+    "web": "cbnk.es",
     "logo": "logos/banco-caminos.png"
   },
   {
@@ -132,6 +156,7 @@
     "nombre": "Bancofar",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "0125"
     ],
@@ -144,6 +169,7 @@
     "nombre": "Bankia",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "2038"
     ],
@@ -156,6 +182,7 @@
     "nombre": "Bankinter",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "0128"
     ],
@@ -168,6 +195,7 @@
     "nombre": "Bankoa",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "0138"
     ],
@@ -180,6 +208,7 @@
     "nombre": "BBVA",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "0182"
     ],
@@ -192,6 +221,7 @@
     "nombre": "Novo Banco",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "0131"
     ],
@@ -204,6 +234,7 @@
     "nombre": "Banco Finantia Sofinloc",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "0220"
     ],
@@ -216,6 +247,7 @@
     "nombre": "Blockchain.com",
     "pais": "ES",
     "tipo": "cripto",
+    "activa": true,
     "prefijos": [],
     "marca": "blockchain-com",
     "web": "blockchain.com",
@@ -226,6 +258,7 @@
     "nombre": "CaixaBank",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "2100"
     ],
@@ -238,6 +271,7 @@
     "nombre": "CaixaBank Consumer Finance",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [],
     "marca": "caixabank",
     "web": "caixabankpc.com",
@@ -248,6 +282,7 @@
     "nombre": "Caixa Callosa",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3105"
     ],
@@ -260,6 +295,7 @@
     "nombre": "Banco Caixa Geral",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "0130"
     ],
@@ -272,6 +308,7 @@
     "nombre": "Caixa Guissona",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3140"
     ],
@@ -284,6 +321,7 @@
     "nombre": "Caixa Albalat",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3186"
     ],
@@ -296,6 +334,7 @@
     "nombre": "Caixa Alqueries",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3119"
     ],
@@ -308,6 +347,7 @@
     "nombre": "Caixaltea",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3045"
     ],
@@ -320,6 +360,7 @@
     "nombre": "Caixa Petrer",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3029"
     ],
@@ -332,6 +373,7 @@
     "nombre": "Caixa Alginet",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3179"
     ],
@@ -344,6 +386,7 @@
     "nombre": "Caixa Almenara",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3095"
     ],
@@ -356,6 +399,7 @@
     "nombre": "Caixa Burriana",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3112"
     ],
@@ -368,6 +412,7 @@
     "nombre": "Caixa Xilxes",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3157"
     ],
@@ -380,6 +425,7 @@
     "nombre": "Caixa Nules",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3135"
     ],
@@ -392,6 +438,7 @@
     "nombre": "Caixa Rural Vila-real",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3110"
     ],
@@ -404,6 +451,7 @@
     "nombre": "Caixa Vilafamés",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3165"
     ],
@@ -416,6 +464,7 @@
     "nombre": "Caixa Vilavella",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3160"
     ],
@@ -428,6 +477,7 @@
     "nombre": "Caixa Sant Vicent",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3102"
     ],
@@ -440,6 +490,7 @@
     "nombre": "Caixa Turís",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3123"
     ],
@@ -452,6 +503,7 @@
     "nombre": "Caja de Ingenieros",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3025"
     ],
@@ -464,6 +516,7 @@
     "nombre": "Laboral Kutxa",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3035"
     ],
@@ -476,6 +529,7 @@
     "nombre": "Cajamar",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3058"
     ],
@@ -488,6 +542,7 @@
     "nombre": "CajaSur",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "0237"
     ],
@@ -500,6 +555,7 @@
     "nombre": "Carrefour Pass (Visa)",
     "pais": "ES",
     "tipo": "tarjeta",
+    "activa": true,
     "prefijos": [],
     "marca": "carrefour-pass-visa",
     "web": "pass.carrefour.es",
@@ -510,6 +566,7 @@
     "nombre": "CCM (Banco de Castilla-La Mancha)",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "2105"
     ],
@@ -522,6 +579,7 @@
     "nombre": "Visa Cepsa",
     "pais": "ES",
     "tipo": "tarjeta",
+    "activa": true,
     "prefijos": [],
     "marca": "visa-cepsa",
     "web": "cepsa.es",
@@ -532,6 +590,7 @@
     "nombre": "Coinc",
     "pais": "ES",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "0128"
     ],
@@ -544,6 +603,7 @@
     "nombre": "Colonya Caixa Pollença",
     "pais": "ES",
     "tipo": "caja_ahorros",
+    "activa": true,
     "prefijos": [
       "2056"
     ],
@@ -556,6 +616,7 @@
     "nombre": "Caja Rural de Cheste",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3121"
     ],
@@ -568,6 +629,7 @@
     "nombre": "Caixa Rural de Villar",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3152"
     ],
@@ -580,6 +642,7 @@
     "nombre": "Cuenta Facto (Banca Farmafactoring)",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "1554"
     ],
@@ -592,6 +655,7 @@
     "nombre": "Deutsche Bank",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "0019"
     ],
@@ -604,6 +668,7 @@
     "nombre": "Edenred",
     "pais": "ES",
     "tipo": "tarjeta",
+    "activa": true,
     "prefijos": [],
     "marca": "edenred",
     "web": "edenred.es",
@@ -614,6 +679,7 @@
     "nombre": "España Duero",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "2108"
     ],
@@ -626,6 +692,7 @@
     "nombre": "EVO Banco",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "0239"
     ],
@@ -638,6 +705,7 @@
     "nombre": "Ibercaja",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "2085"
     ],
@@ -650,6 +718,7 @@
     "nombre": "Iberia Cards",
     "pais": "ES",
     "tipo": "tarjeta",
+    "activa": true,
     "prefijos": [],
     "marca": "iberia-cards",
     "web": "iberiacards.es",
@@ -660,6 +729,7 @@
     "nombre": "imagin",
     "pais": "ES",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "2100"
     ],
@@ -672,6 +742,7 @@
     "nombre": "ING",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "1465"
     ],
@@ -684,6 +755,7 @@
     "nombre": "Inversis",
     "pais": "ES",
     "tipo": "inversion",
+    "activa": true,
     "prefijos": [
       "0232"
     ],
@@ -696,6 +768,7 @@
     "nombre": "Kutxabank",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "2095"
     ],
@@ -708,6 +781,7 @@
     "nombre": "Liberbank",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "2048"
     ],
@@ -720,6 +794,7 @@
     "nombre": "Banco Mediolanum",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "0186"
     ],
@@ -732,6 +807,7 @@
     "nombre": "Oficina Directa",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "0238"
     ],
@@ -744,6 +820,7 @@
     "nombre": "Openbank",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "0073"
     ],
@@ -756,6 +833,7 @@
     "nombre": "Banco Pastor",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "0238"
     ],
@@ -768,6 +846,7 @@
     "nombre": "Banco Pichincha",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "0235"
     ],
@@ -780,6 +859,7 @@
     "nombre": "Banco Popular",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "0075"
     ],
@@ -792,6 +872,7 @@
     "nombre": "Popular Banca Privada",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "0233"
     ],
@@ -804,6 +885,7 @@
     "nombre": "Renta 4 Banco",
     "pais": "ES",
     "tipo": "inversion",
+    "activa": true,
     "prefijos": [
       "0083"
     ],
@@ -816,6 +898,7 @@
     "nombre": "Caixa Rural Torrent",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "3118"
     ],
@@ -828,6 +911,7 @@
     "nombre": "Ruralvía (Grupo Caja Rural)",
     "pais": "ES",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [],
     "marca": "ruralvia-grupo-caja-rural",
     "web": "ruralvia.com",
@@ -838,6 +922,7 @@
     "nombre": "Banco Sabadell",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "0081"
     ],
@@ -850,6 +935,7 @@
     "nombre": "Banco Santander",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "0049"
     ],
@@ -862,6 +948,7 @@
     "nombre": "Self Bank (Singular Bank)",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "1490"
     ],
@@ -874,6 +961,7 @@
     "nombre": "Solred",
     "pais": "ES",
     "tipo": "tarjeta",
+    "activa": true,
     "prefijos": [],
     "marca": "solred",
     "web": "repsol.es",
@@ -884,6 +972,7 @@
     "nombre": "Targobank",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "0216"
     ],
@@ -896,6 +985,7 @@
     "nombre": "Triodos Bank",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "1491"
     ],
@@ -908,6 +998,7 @@
     "nombre": "Unicaja",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "2103"
     ],
@@ -920,6 +1011,7 @@
     "nombre": "uno-e",
     "pais": "ES",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "0227"
     ],
@@ -932,6 +1024,7 @@
     "nombre": "Western Union",
     "pais": "ES",
     "tipo": "pagos",
+    "activa": true,
     "prefijos": [],
     "marca": "western-union",
     "web": "westernunion.com",
@@ -942,6 +1035,7 @@
     "nombre": "WiZink",
     "pais": "ES",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "0229"
     ],
@@ -954,9 +1048,8 @@
     "nombre": "Qonto",
     "pais": "ES",
     "tipo": "neobanco",
-    "prefijos": [
-      "6713"
-    ],
+    "activa": true,
+    "prefijos": [],
     "marca": "qonto",
     "web": "qonto.com",
     "logo": "logos/qonto.svg"
@@ -966,6 +1059,7 @@
     "nombre": "Revolut",
     "pais": "ES",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "1583"
     ],
@@ -978,6 +1072,7 @@
     "nombre": "PayPal",
     "pais": "ES",
     "tipo": "pagos",
+    "activa": true,
     "prefijos": [],
     "marca": "paypal",
     "web": "paypal.com",
@@ -988,6 +1083,7 @@
     "nombre": "Stripe",
     "pais": "ES",
     "tipo": "pagos",
+    "activa": true,
     "prefijos": [],
     "marca": "stripe",
     "web": "stripe.com",
@@ -998,6 +1094,7 @@
     "nombre": "Aplazame",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [],
     "marca": "aplazame",
     "web": "aplazame.com",
@@ -1008,6 +1105,7 @@
     "nombre": "seQura",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [],
     "marca": "sequra",
     "web": "sequra.com",
@@ -1018,6 +1116,7 @@
     "nombre": "Cofidis",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [
       "1543"
     ],
@@ -1030,6 +1129,7 @@
     "nombre": "Santander Consumer Finance",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [
       "0224"
     ],
@@ -1042,6 +1142,7 @@
     "nombre": "Cetelem",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [
       "0225"
     ],
@@ -1054,6 +1155,7 @@
     "nombre": "Financiera El Corte Inglés",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [],
     "marca": "financiera-el-corte-ingles",
     "web": "financieraelcorteingles.es",
@@ -1064,6 +1166,7 @@
     "nombre": "Bankinter Consumer Finance",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [],
     "marca": "bankinter",
     "web": "bankinterconsumerfinance.com",
@@ -1074,6 +1177,7 @@
     "nombre": "Sabadell Consumer Finance",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [],
     "marca": "banco-sabadell",
     "web": "sabadellconsumer.com",
@@ -1084,6 +1188,7 @@
     "nombre": "Oney",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [],
     "marca": "oney-banque",
     "web": "oney.es",
@@ -1094,6 +1199,7 @@
     "nombre": "Klarna",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [],
     "marca": "klarna",
     "web": "klarna.com",
@@ -1104,6 +1210,7 @@
     "nombre": "Pepper Money",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [],
     "marca": "pepper-money",
     "web": "peppermoney.es",
@@ -1114,6 +1221,7 @@
     "nombre": "Younited",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [],
     "marca": "younited",
     "web": "es.younited-credit.com",
@@ -1124,6 +1232,7 @@
     "nombre": "Mobilize Financial Services (RCI Banque)",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [
       "1508"
     ],
@@ -1136,6 +1245,7 @@
     "nombre": "Toyota Financial Services",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [
       "1487"
     ],
@@ -1148,6 +1258,7 @@
     "nombre": "BMW Bank",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [
       "1533"
     ],
@@ -1160,6 +1271,7 @@
     "nombre": "Mercedes-Benz Financial Services",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [
       "1523"
     ],
@@ -1172,6 +1284,7 @@
     "nombre": "CA Auto Bank",
     "pais": "ES",
     "tipo": "financiera",
+    "activa": true,
     "prefijos": [],
     "marca": "ca-auto-bank",
     "web": "ca-autobank.es",
@@ -1182,6 +1295,7 @@
     "nombre": "HypoVereinsbank",
     "pais": "DE",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [],
     "marca": "hypovereinsbank",
     "web": "hypovereinsbank.de",
@@ -1192,6 +1306,7 @@
     "nombre": "Commerzbank",
     "pais": "DE",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [],
     "marca": "commerzbank",
     "web": "commerzbank.de",
@@ -1202,6 +1317,7 @@
     "nombre": "Deutsche Bank",
     "pais": "DE",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [],
     "marca": "deutsche-bank",
     "web": "deutsche-bank.de",
@@ -1212,6 +1328,7 @@
     "nombre": "DKB",
     "pais": "DE",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "12030000"
     ],
@@ -1224,6 +1341,7 @@
     "nombre": "Mittelbrandenburgische Sparkasse",
     "pais": "DE",
     "tipo": "caja_ahorros",
+    "activa": true,
     "prefijos": [
       "16050000"
     ],
@@ -1236,6 +1354,7 @@
     "nombre": "Berliner Sparkasse",
     "pais": "DE",
     "tipo": "caja_ahorros",
+    "activa": true,
     "prefijos": [
       "10050000"
     ],
@@ -1248,6 +1367,7 @@
     "nombre": "Sparkasse KölnBonn",
     "pais": "DE",
     "tipo": "caja_ahorros",
+    "activa": true,
     "prefijos": [
       "37050198",
       "38050000"
@@ -1261,6 +1381,7 @@
     "nombre": "N26",
     "pais": "DE",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "10011001"
     ],
@@ -1273,6 +1394,7 @@
     "nombre": "Revolut",
     "pais": "DE",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "10010178"
     ],
@@ -1285,6 +1407,7 @@
     "nombre": "American Express",
     "pais": "DE",
     "tipo": "tarjeta",
+    "activa": true,
     "prefijos": [],
     "marca": "american-express",
     "web": "americanexpress.com",
@@ -1295,6 +1418,7 @@
     "nombre": "first direct",
     "pais": "GB",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "HBUK",
       "MIDL"
@@ -1308,6 +1432,7 @@
     "nombre": "TSB",
     "pais": "GB",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "TSBS"
     ],
@@ -1320,6 +1445,7 @@
     "nombre": "Bank of Scotland",
     "pais": "GB",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "BOFS"
     ],
@@ -1332,6 +1458,7 @@
     "nombre": "Bank of Ireland UK",
     "pais": "GB",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "BOFI"
     ],
@@ -1344,6 +1471,7 @@
     "nombre": "NatWest",
     "pais": "GB",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "NWBK"
     ],
@@ -1356,6 +1484,7 @@
     "nombre": "HSBC UK",
     "pais": "GB",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "HBUK"
     ],
@@ -1368,6 +1497,7 @@
     "nombre": "Royal Bank of Scotland",
     "pais": "GB",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "RBOS"
     ],
@@ -1380,6 +1510,7 @@
     "nombre": "Barclaycard",
     "pais": "GB",
     "tipo": "tarjeta",
+    "activa": true,
     "prefijos": [],
     "marca": "barclaycard",
     "web": "barclaycard.co.uk",
@@ -1390,6 +1521,7 @@
     "nombre": "Barclays",
     "pais": "GB",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "BUKB",
       "BARC"
@@ -1403,6 +1535,7 @@
     "nombre": "Lloyds Bank",
     "pais": "GB",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "LOYD"
     ],
@@ -1415,6 +1548,7 @@
     "nombre": "Halifax",
     "pais": "GB",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "HLFX"
     ],
@@ -1427,6 +1561,7 @@
     "nombre": "Nationwide",
     "pais": "GB",
     "tipo": "caja_ahorros",
+    "activa": true,
     "prefijos": [
       "NAIA"
     ],
@@ -1439,6 +1574,7 @@
     "nombre": "Revolut",
     "pais": "GB",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "REVO"
     ],
@@ -1451,6 +1587,7 @@
     "nombre": "Ulster Bank",
     "pais": "GB",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "ULSB"
     ],
@@ -1463,6 +1600,7 @@
     "nombre": "MBNA",
     "pais": "GB",
     "tipo": "tarjeta",
+    "activa": true,
     "prefijos": [],
     "marca": "mbna",
     "web": "mbna.co.uk",
@@ -1473,6 +1611,7 @@
     "nombre": "American Express",
     "pais": "GB",
     "tipo": "tarjeta",
+    "activa": true,
     "prefijos": [],
     "marca": "american-express",
     "web": "americanexpress.com",
@@ -1483,6 +1622,7 @@
     "nombre": "Banque BCP",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "12579"
     ],
@@ -1495,6 +1635,7 @@
     "nombre": "BNP Paribas",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "30004"
     ],
@@ -1507,6 +1648,7 @@
     "nombre": "BNP Paribas Antilles-Guyane",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "13088"
     ],
@@ -1519,6 +1661,7 @@
     "nombre": "BNP Paribas Réunion",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "41919"
     ],
@@ -1531,6 +1674,7 @@
     "nombre": "DispoBank",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [],
     "marca": "dispobank",
     "web": "dispobank.fr",
@@ -1541,6 +1685,7 @@
     "nombre": "Shine",
     "pais": "FR",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "17418"
     ],
@@ -1553,6 +1698,7 @@
     "nombre": "Banque Casino (Floa)",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "14628"
     ],
@@ -1565,6 +1711,7 @@
     "nombre": "BRED Banque Populaire",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "10107"
     ],
@@ -1577,6 +1724,7 @@
     "nombre": "Société Marseillaise de Crédit",
     "pais": "FR",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "30077"
     ],
@@ -1589,6 +1737,7 @@
     "nombre": "Crédit Maritime",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": false,
     "prefijos": [],
     "marca": "credit-maritime",
     "web": "creditmaritime.fr",
@@ -1599,6 +1748,7 @@
     "nombre": "Hello bank!",
     "pais": "FR",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "30004"
     ],
@@ -1611,6 +1761,7 @@
     "nombre": "Banque Laydernier",
     "pais": "FR",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "10228"
     ],
@@ -1623,6 +1774,7 @@
     "nombre": "Milleis Banque",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "24599"
     ],
@@ -1635,6 +1787,7 @@
     "nombre": "Banque Chalus",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "10188"
     ],
@@ -1647,6 +1800,7 @@
     "nombre": "CIC",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "30066"
     ],
@@ -1659,6 +1813,7 @@
     "nombre": "Carrefour Banque",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "19870"
     ],
@@ -1671,6 +1826,7 @@
     "nombre": "Unilend",
     "pais": "FR",
     "tipo": "inversion",
+    "activa": false,
     "prefijos": [],
     "marca": "unilend",
     "web": "unilend.fr",
@@ -1681,6 +1837,7 @@
     "nombre": "AXA Banque",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "12548"
     ],
@@ -1693,6 +1850,7 @@
     "nombre": "Nickel",
     "pais": "FR",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "16598"
     ],
@@ -1705,6 +1863,7 @@
     "nombre": "Banque SBE",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "17679"
     ],
@@ -1717,6 +1876,7 @@
     "nombre": "Société Générale",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "30003"
     ],
@@ -1729,6 +1889,7 @@
     "nombre": "HSBC France",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "30056"
     ],
@@ -1741,6 +1902,7 @@
     "nombre": "Banque Transatlantique",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "30568"
     ],
@@ -1753,6 +1915,7 @@
     "nombre": "Boursorama (BoursoBank)",
     "pais": "FR",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "40618"
     ],
@@ -1765,6 +1928,7 @@
     "nombre": "Crédit Coopératif",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "42559"
     ],
@@ -1777,6 +1941,7 @@
     "nombre": "Banque Rhône-Alpes",
     "pais": "FR",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "10468"
     ],
@@ -1789,6 +1954,7 @@
     "nombre": "Crédit Mutuel",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "10278"
     ],
@@ -1801,6 +1967,7 @@
     "nombre": "Crédit Mutuel Massif Central",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "10278"
     ],
@@ -1813,6 +1980,7 @@
     "nombre": "Crédit Mutuel Antilles-Guyane",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "10278"
     ],
@@ -1825,6 +1993,7 @@
     "nombre": "Crédit Mutuel de Bretagne",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "15589"
     ],
@@ -1837,6 +2006,7 @@
     "nombre": "Crédit Mutuel du Sud-Ouest",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "15589"
     ],
@@ -1849,6 +2019,7 @@
     "nombre": "Crédit Mutuel Maine-Anjou, Basse-Normandie",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "15489"
     ],
@@ -1861,6 +2032,7 @@
     "nombre": "Crédit Mutuel Nord Europe",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "15629"
     ],
@@ -1873,6 +2045,7 @@
     "nombre": "Crédit Mutuel Océan",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "15519"
     ],
@@ -1885,6 +2058,7 @@
     "nombre": "Banque de la Réunion",
     "pais": "FR",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [],
     "marca": "banque-de-la-reunion",
     "web": "banquedelareunion.fr",
@@ -1895,6 +2069,7 @@
     "nombre": "LCL",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "30002"
     ],
@@ -1907,6 +2082,7 @@
     "nombre": "Banque Courtois",
     "pais": "FR",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "10268"
     ],
@@ -1919,6 +2095,7 @@
     "nombre": "C-zam",
     "pais": "FR",
     "tipo": "neobanco",
+    "activa": false,
     "prefijos": [],
     "marca": "c-zam",
     "web": "compteczam.fr",
@@ -1929,6 +2106,7 @@
     "nombre": "BforBank",
     "pais": "FR",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "16218"
     ],
@@ -1941,6 +2119,7 @@
     "nombre": "Orange Bank",
     "pais": "FR",
     "tipo": "neobanco",
+    "activa": false,
     "prefijos": [
       "18370"
     ],
@@ -1953,6 +2132,7 @@
     "nombre": "Groupama Banque",
     "pais": "FR",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "18370"
     ],
@@ -1965,6 +2145,7 @@
     "nombre": "Yomoni",
     "pais": "FR",
     "tipo": "inversion",
+    "activa": true,
     "prefijos": [],
     "marca": "yomoni",
     "web": "yomoni.fr",
@@ -1975,6 +2156,7 @@
     "nombre": "Oney Banque",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "12869"
     ],
@@ -1987,6 +2169,7 @@
     "nombre": "American Express",
     "pais": "FR",
     "tipo": "tarjeta",
+    "activa": true,
     "prefijos": [],
     "marca": "american-express",
     "web": "americanexpress.com",
@@ -1997,6 +2180,7 @@
     "nombre": "Banque de Savoie",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "10548"
     ],
@@ -2009,6 +2193,7 @@
     "nombre": "Qonto",
     "pais": "FR",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "16958"
     ],
@@ -2021,6 +2206,7 @@
     "nombre": "ING",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "30438"
     ],
@@ -2033,6 +2219,7 @@
     "nombre": "Crédit Agricole Val de France",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "14406"
     ],
@@ -2045,6 +2232,7 @@
     "nombre": "Crédit Agricole Nord Est",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "10206"
     ],
@@ -2057,6 +2245,7 @@
     "nombre": "Crédit Agricole Lorraine",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "16106"
     ],
@@ -2069,6 +2258,7 @@
     "nombre": "Crédit Agricole Franche-Comté",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "12506"
     ],
@@ -2081,6 +2271,7 @@
     "nombre": "Crédit Agricole Pyrénées Gascogne",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "16906"
     ],
@@ -2093,6 +2284,7 @@
     "nombre": "Crédit Agricole Brie Picardie",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "18706"
     ],
@@ -2105,6 +2297,7 @@
     "nombre": "Crédit Agricole Alsace Vosges",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "17206"
     ],
@@ -2117,6 +2310,7 @@
     "nombre": "Crédit Agricole Ile-de-France",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "18206"
     ],
@@ -2129,6 +2323,7 @@
     "nombre": "Crédit Agricole Touraine Poitou",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "19406"
     ],
@@ -2141,6 +2336,7 @@
     "nombre": "Crédit Agricole Toulouse 31",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "13106"
     ],
@@ -2153,6 +2349,7 @@
     "nombre": "Crédit Agricole Sud Rhône Alpes",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "13906"
     ],
@@ -2165,6 +2362,7 @@
     "nombre": "Crédit Agricole Sud Méditerranée",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "17106"
     ],
@@ -2177,6 +2375,7 @@
     "nombre": "Crédit Agricole Réunion",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "19906"
     ],
@@ -2189,6 +2388,7 @@
     "nombre": "Crédit Agricole Provence Côte d'Azur",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "19106"
     ],
@@ -2201,6 +2401,7 @@
     "nombre": "Crédit Agricole Normandie Seine",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "18306"
     ],
@@ -2213,6 +2414,7 @@
     "nombre": "Crédit Agricole Normandie",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "16606"
     ],
@@ -2225,6 +2427,7 @@
     "nombre": "Crédit Agricole Nord Midi-Pyrénées",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "11206"
     ],
@@ -2237,6 +2440,7 @@
     "nombre": "Crédit Agricole Nord de France",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "16706"
     ],
@@ -2249,6 +2453,7 @@
     "nombre": "Crédit Agricole Morbihan",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "16006"
     ],
@@ -2261,6 +2466,7 @@
     "nombre": "Crédit Agricole Charente-Maritime Deux-Sèvres",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "11706"
     ],
@@ -2273,6 +2479,7 @@
     "nombre": "Crédit Agricole Martinique-Guyane",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "19806"
     ],
@@ -2285,6 +2492,7 @@
     "nombre": "Crédit Agricole Loire Haute-Loire",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "14506"
     ],
@@ -2297,6 +2505,7 @@
     "nombre": "Crédit Agricole Languedoc",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "13506"
     ],
@@ -2309,6 +2518,7 @@
     "nombre": "Crédit Agricole Ille-et-Vilaine",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "13606"
     ],
@@ -2321,6 +2531,7 @@
     "nombre": "Crédit Agricole Guadeloupe",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "14006"
     ],
@@ -2333,6 +2544,7 @@
     "nombre": "Crédit Agricole Finistère",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "12906"
     ],
@@ -2345,6 +2557,7 @@
     "nombre": "Crédit Agricole Côtes d'Armor",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "12206"
     ],
@@ -2357,6 +2570,7 @@
     "nombre": "Crédit Agricole Corse",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "12006"
     ],
@@ -2369,6 +2583,7 @@
     "nombre": "Crédit Agricole Charente-Périgord",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "12406"
     ],
@@ -2381,6 +2596,7 @@
     "nombre": "Crédit Agricole Champagne-Bourgogne",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "11006"
     ],
@@ -2393,6 +2609,7 @@
     "nombre": "Crédit Agricole Centre-Ouest",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "19506"
     ],
@@ -2405,6 +2622,7 @@
     "nombre": "Crédit Agricole Centre France",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "16806"
     ],
@@ -2417,6 +2635,7 @@
     "nombre": "Crédit Agricole Centre-Est",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "17806"
     ],
@@ -2429,6 +2648,7 @@
     "nombre": "Crédit Agricole Atlantique Vendée",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "14706"
     ],
@@ -2441,6 +2661,7 @@
     "nombre": "Crédit Agricole Anjou Maine",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "17906"
     ],
@@ -2453,6 +2674,7 @@
     "nombre": "Crédit Agricole Alpes Provence",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "11306"
     ],
@@ -2465,6 +2687,7 @@
     "nombre": "Crédit Agricole Centre Loire",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "14806"
     ],
@@ -2477,6 +2700,7 @@
     "nombre": "Crédit Agricole Aquitaine",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "13306"
     ],
@@ -2489,6 +2713,7 @@
     "nombre": "Crédit Agricole des Savoie",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "18106"
     ],
@@ -2501,6 +2726,7 @@
     "nombre": "Banque Populaire du Sud",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "16607"
     ],
@@ -2513,6 +2739,7 @@
     "nombre": "Banque Populaire Méditerranée",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "14607"
     ],
@@ -2525,6 +2752,7 @@
     "nombre": "Banque Populaire Grand Ouest",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "13807"
     ],
@@ -2537,6 +2765,7 @@
     "nombre": "Banque Populaire du Nord",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "13507"
     ],
@@ -2549,6 +2778,7 @@
     "nombre": "Banque Populaire Alsace Lorraine Champagne",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "14707"
     ],
@@ -2561,6 +2791,7 @@
     "nombre": "Banque Populaire Bourgogne Franche-Comté",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "10807"
     ],
@@ -2573,6 +2804,7 @@
     "nombre": "Banque Populaire Aquitaine Centre Atlantique",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "10907"
     ],
@@ -2585,6 +2817,7 @@
     "nombre": "Banque Populaire Auvergne Rhône Alpes",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "16807",
       "11907"
@@ -2598,6 +2831,7 @@
     "nombre": "Banque Populaire Occitane",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "17807"
     ],
@@ -2610,6 +2844,7 @@
     "nombre": "Banque Populaire Rives de Paris",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "10207"
     ],
@@ -2622,6 +2857,7 @@
     "nombre": "Banque Populaire Val de France",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [
       "18707"
     ],
@@ -2634,6 +2870,7 @@
     "nombre": "Arkéa Banque Privée",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [],
     "marca": "arkea-banque-privee",
     "web": "arkeabanqueprivee.fr",
@@ -2644,6 +2881,7 @@
     "nombre": "Banque Nuger",
     "pais": "FR",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "13489"
     ],
@@ -2656,6 +2894,7 @@
     "nombre": "La Banque Postale",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "20041"
     ],
@@ -2668,6 +2907,7 @@
     "nombre": "Crédit du Nord",
     "pais": "FR",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "30076"
     ],
@@ -2680,6 +2920,7 @@
     "nombre": "Caisse d'Epargne",
     "pais": "FR",
     "tipo": "cooperativa",
+    "activa": true,
     "prefijos": [],
     "marca": "caisse-d-epargne",
     "web": "caisse-epargne.fr",
@@ -2690,6 +2931,7 @@
     "nombre": "Natixis Interépargne",
     "pais": "FR",
     "tipo": "inversion",
+    "activa": true,
     "prefijos": [
       "14948"
     ],
@@ -2702,6 +2944,7 @@
     "nombre": "Banque Tarneaud",
     "pais": "FR",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "10558"
     ],
@@ -2714,6 +2957,7 @@
     "nombre": "Banque Kolb",
     "pais": "FR",
     "tipo": "banco",
+    "activa": false,
     "prefijos": [
       "13259"
     ],
@@ -2726,6 +2970,7 @@
     "nombre": "Fortuneo",
     "pais": "FR",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "14518"
     ],
@@ -2738,6 +2983,7 @@
     "nombre": "Banque Palatine",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "40978"
     ],
@@ -2750,6 +2996,7 @@
     "nombre": "Revolut",
     "pais": "FR",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "28233"
     ],
@@ -2762,6 +3009,7 @@
     "nombre": "Monabanq",
     "pais": "FR",
     "tipo": "neobanco",
+    "activa": true,
     "prefijos": [
       "14690"
     ],
@@ -2774,6 +3022,7 @@
     "nombre": "SwissLife Banque Privée",
     "pais": "FR",
     "tipo": "banco",
+    "activa": true,
     "prefijos": [
       "11238"
     ],
