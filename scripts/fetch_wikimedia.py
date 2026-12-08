@@ -61,6 +61,9 @@ def main():
                 break
             print(f"FAIL {stem}: HTTP {e.code}")
             continue
+        if data.lstrip()[:15].lower().startswith((b"<!doctype html", b"<html")):
+            print(f"FAIL {stem}: got an HTML error page instead of the file")
+            continue
         for old in logos.glob(stem + ".*"):
             old.unlink()
         dest.write_bytes(data)
